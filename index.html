@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monthly Budget Widget</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="widget" aria-label="Monthly Budget">
+        <header class="widget__header">
+          <div class="widget__title-block">
+            <div class="widget__title">Monthly Budget</div>
+            <div class="widget__amount">$12,000</div>
+          </div>
+          <button class="widget__button" type="button">More Details</button>
+        </header>
+
+        <div class="widget__stats">
+          <div class="widget__stat">
+            <div class="widget__stat-label">Spend</div>
+            <div class="widget__stat-value">$1,200</div>
+          </div>
+          <div class="widget__stat widget__stat--right">
+            <div class="widget__stat-label">Budget remaining</div>
+            <div class="widget__stat-value">$1,200</div>
+          </div>
+        </div>
+
+        <div class="widget__progress" style="--progress: 85%">
+          <div class="widget__track">
+            <div class="widget__fill"></div>
+            <div class="widget__marker"></div>
+            <div class="widget__fire" aria-hidden="true">🔥</div>
+          </div>
+        </div>
+
+        <div class="widget__status">Ongoing</div>
+      </section>
+    </main>
+  </body>
+</html>
